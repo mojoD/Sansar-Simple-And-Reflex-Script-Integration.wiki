@@ -2,9 +2,9 @@
 
 This script is meant to be placed in a 3d model object.  You define logical control surfaces for that 3d model in terms of rectangles that have x,y positions that are relative to the center of the model.  It maps this logical control surface, so, that if the user interacts with that portion of the model it will send a message that you define.
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/ComplexInteractionCircular.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/RectangleControlSurfaces.png)
 
-In this example, a 3d model was created that looked like 5 drums.  A logical control surface was determined for each top of each drum in the model.  The X,Y and radius for each circular control surface is entered as a string in the Trigger Complex Interaction configuration in the following format (MessageToSend, Relative X, Relative Y, Radius, Z Minimum and Z Maximum).  The Z-Minimum and Z-Maximum allow you to stack control surfaces at different heights so that you could overlap control surfaces as long as they were at different heights.
+In this example, a 3d model was created that will be used as a keypad.  A logical control surface was determined 12 rectangles representing a typical keypad layout.  The four X,Y coordinates for each corner of the rectangular control surface is entered as a string in the Trigger Complex Interaction configuration in the following format (MessageToSend, Relative X1, Relative Y1, Relative X2, Relative Y2, Relative X3, Relative Y3, Relative X4, Relative Y4, Z-Minimum and Z-Maximum).  The Z-Minimum and Z-Maximum allow you to stack control surfaces at different heights so that you could overlap control surfaces as long as they were at different heights.  You can also use this to be able to rotate the model to work in both the laying down or standing up positions with this script.
 
 **Complex Interaction** - message you want to appear when a person hovers over the model before interacting with it.
 
