@@ -10,7 +10,7 @@ The Sample Pack is used to map message numbers to samples and pitch offsets and 
 
 You can load up to 10 Samples currently.
 
-These Samples are mapped to actual incoming messages internally in the code.  An example of that portion of the code is:
+These Samples are mapped to actual incoming messages internally in the code.  The first entry is the name of the instrument (i.e. "piano"), the rest of the entries are pairs.  The first is the sample name to use, the second is the offset.  For example the first pair tells the Action Instrument playing the samples to use "BrightPianoC2" sample and pitch offset it -25 (i.e. 25 semitones lower than C2).  You can page through the code here to see how it maps samples and offsets to make up all the notes on the piano.  An example of that portion of the code is:
 
         sendInstrument.InstrumentArray.Add("piano");  //name of the instrument is the first entry
         sendInstrument.InstrumentArray.Add("BrightPianoC2"); sendInstrument.InstrumentArray.Add("-25");
