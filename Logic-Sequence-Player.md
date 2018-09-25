@@ -2,7 +2,7 @@
 
 The Logic Sequence Player will send a group of messages at intervals determined by a set of of timing delays.  This can be used to play songs, control lights, move objects or any other actions that need to be controlled via timed messages.
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/LogicSequenceChecker.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/LogicSequencePlayer.png)
 
 **Trigger Event** - this is the event that the Logic Sequence Player is listening for to start the sending of messages.  In this case, when it receives the PlaySequence message it will being sending the messages from the Sequence String.
 
