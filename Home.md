@@ -2,3 +2,13 @@ Welcome to the Sansar-Simple-And-Reflex-Script-Integration wiki!  This wiki is a
 
 ### Triggers / Sensors
   * [Complex Interaction Circle](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Complex-Interaction)
+  * [Complex Interaction Rectangle](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Complex-Interaction-Rectangle)
+  * [Proximity Detector](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Proximity-Detector)
+  * [Key Pressed](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Key-Pressed)
+
+### Logic
+  * [Logic Sequence Checker](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Proximity-Detector)
+  * [Logic Sequence Player](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Logic-Sequence-Player)
+
+### Action / Actuator
+  * [Action Instrument](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Action-Instrument)
