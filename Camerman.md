@@ -6,6 +6,7 @@ The cameraman script works by taking control of an avatar and a disc that the av
 
 You can predefine up to 18 camera positions to move the cameraman and disc to.  The format of the comma delimited control string is EventName, the word dummy, X position, Y position, Z position and Z rotation.  The X, Y and Z Positions are in world coordinates and not relative coordinates.
 
+Sansar-Simple-And-Reflex-Script-Integration/images/camerconfig.png
 
 ## Assigning a Cameraman 
 
