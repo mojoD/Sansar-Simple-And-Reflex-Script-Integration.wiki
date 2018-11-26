@@ -1,0 +1,18 @@
+## Overview
+
+The cameraman script works by taking control of an avatar and a disc that the avatar is standing on.  It teleports the avatar and disc to a position and then rotates the disc to rotate the view point of the camera.  Currently you cannot directly rotate the avatar so this disc is rotated to adjust the point of view of the avatar camera.  An avatar and disc is moved to the predefined position when it receives a simple event that has been assigned to it.  This simple event can be sent by using simple chat commands, simple collisions or PC Keys.
+
+## Configure Camera Positions
+
+You can predefine up to 18 camera positions to move the cameraman and disc to.  The format of the comma delimited control string is EventName, the word dummy, X position, Y position, Z position and Z rotation.  The X, Y and Z Positions are in world coordinates and not relative coordinates.
+
+
+## Assigning a Cameraman 
+
+The Cameraman is assigned in an experience by being the avatar that issues an event named SetCameraMan.  This is most easily done by setting up a Trigger Volume and configuring a Simple Collision to send the event (which by default sends the Cameraman's Avatar ID to the Camera Script.  
+
+For convenience, it is best to also include a local teleport script with the XYZ coordinates of the initial position of the disc to place the cameraman on the disc to start with.  
+
+## Using the Camera
+
+Once the Cameraman has gone into the Trigger Volume they are teleported to the disc.  They should then go in first person and for the most part not move around beyond adjusting the position they are looking at using the right mouse.  They should be in desktop mode and not VR mode.  A typical scenario is the Director (one controlling the Cameraman) should issue the Camera Position Events.  Here is a short video showing what is going on when commands are issued.
