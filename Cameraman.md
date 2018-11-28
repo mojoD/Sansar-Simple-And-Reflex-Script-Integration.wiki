@@ -10,17 +10,19 @@ You can predefine up to 18 camera positions to move the cameraman and disc to.  
 
 Here is an example of how to send commands using Simple Chat Commands
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/images/chatcommands.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/chatcommands.png)
+
+You can also set PC Keys to send the commmands.
 
 ## Assigning a Cameraman 
 
 The Cameraman is assigned in an experience by being the avatar that issues an event named SetCameraMan.  This is most easily done by setting up a Trigger Volume and configuring a Simple Collision to send the event (which by default sends the Cameraman's Avatar ID to the Camera Script.  The Avatar that wants to become the Cameraman then walks into the Trigger Volume and they are assigned as the cameraman.
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/images/SetCameraManScript.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/SetCameraManScript.png)
 
 For convenience, it is best to also include a local teleport script with the XYZ coordinates of the initial position of the disc to place the cameraman on the disc to start with.  
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/images/initialteleport.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/initialteleport.png)
 
 ## Using the Camera
 
