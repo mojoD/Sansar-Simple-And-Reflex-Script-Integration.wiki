@@ -8,11 +8,13 @@ You can predefine up to 18 camera positions to move the cameraman and disc to.  
 
 ![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/camerconfig.png)
 
-Here is an example of how to send commands using Simple Chat Commands
+Here is an example of how to send commands using Simple Chat Commands:
 
 ![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/chatcommands.png)
 
-You can also set PC Keys to send the commmands.
+You can also set PC Keys to send the commmands.  Use this script and set up if you want to control the camera via PC keyboard commands:
+
+
 
 ## Assigning a Cameraman 
 
