@@ -16,7 +16,7 @@ Here is an example of how to send commands using Simple Chat Commands:
 
 You can also set PC Keys to send the commmands.  Use this script and set up if you want to control the camera via PC keyboard commands:
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/images/key1.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/key1.png)
 
 ## Assigning a Director
 
