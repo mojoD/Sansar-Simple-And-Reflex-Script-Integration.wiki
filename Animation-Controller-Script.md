@@ -30,4 +30,4 @@ The above is an example of a animated character that is playing guitar.  In this
 
 If these commands are sent via chat you would need to set up a the Simple Chat Commands Script with all the commands you are going to use somewhat like this.  (only 3 commands shown here).
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/chatcommands.png)
