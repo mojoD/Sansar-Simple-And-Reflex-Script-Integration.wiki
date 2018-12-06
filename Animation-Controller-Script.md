@@ -16,6 +16,6 @@ The Animation Controller Script uses Animation Clips to animate.  These animatio
 * Playback Speed - 1 is normal speed.  2 is twice as fast. .5 is half as fast.
 * Blend Duration - not yet implemented.
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/npcanimations.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/npcanimationsNew.png)
 
 The above is an example of a animated character that is playing guitar.  
