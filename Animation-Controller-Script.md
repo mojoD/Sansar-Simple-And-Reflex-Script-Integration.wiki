@@ -18,4 +18,16 @@ The Animation Controller Script uses Animation Clips to animate.  These animatio
 
 ![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/npcanimationsNew.png)
 
-The above is an example of a animated character that is playing guitar.  
+The above is an example of a animated character that is playing guitar.  In this scenario, the person controlling the animation would send a chat command to start the animation.  A typical scenario for a performance would be:
+* Send standIdle command and the NPC would just stand in an idle animation waiting for a new command (i.e. loop).  The animation is from frame 1 to 200 in the uploaded fbx animation.
+* Send the sit command.  Which would playonce and play frames 451 to 600 and transition the NPC from a standing position to a sitting position.  After the sit command finished it issues a sitIdle command (the Done Event).
+* This triggers the sitIdle event and it plays frames 300 to 450 in a loop and the NPC looks like it is sitting and idle.
+* Send a sitPlay command and it plays frames 601 to 750 in a loop and the NPC plays the guitar while sitting.
+* Send a stand command and the NPC stops playing the guitar and it plays frame 600 to 451 (basically plays the sit animation in reverse in order to stand).  It plays this once and then sends the standIdle command.
+* This triggers the standIdle command which loops frame 1 to 200 again.
+* Send a standPlay command which stops the standIdle from playing and plays frames 601 to 750 so the NPC plays the guitar standing up.
+* Send a bow command which loops frames 800 to 950 five (5) times (loop5) so the NPC bows 5 times and then sends a standIdle command which sets the NPC to stand and idle.
+
+If these commands are sent via chat you would need to set up a the Simple Chat Commands Script with all the commands you are going to use somewhat like this.  (only 3 commands shown here).
+
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/
