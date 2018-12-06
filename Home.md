@@ -15,4 +15,4 @@ Welcome to the Sansar-Simple-And-Reflex-Script-Integration wiki!  This wiki is a
   * [NPC Animations Alpha](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/NPC-Animations-Alpha)
   * [Piano Sample Pack](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Piano-Sample-Pack)
   * [Animation Controller](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Animation-Controller-Script)
-  * [Cut Action Camera](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/CameraMan)
+  * [Cut Action Camera](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Cameraman)
