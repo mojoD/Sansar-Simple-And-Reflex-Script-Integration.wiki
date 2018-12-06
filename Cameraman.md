@@ -36,5 +36,7 @@ For convenience, it is best to also include a local teleport script with the XYZ
 
 ## Using the Camera
 
-Once the Cameraman has gone into the Trigger Volume they are teleported to the disc.  They should then go in first person and for the most part not move around beyond adjusting the position they are looking at using the right mouse.  They should be in desktop mode and not VR mode.  A typical scenario is the Director (one controlling the Cameraman) should issue the Camera Position Events.  Here is a short video showing what is going on when commands are issued.
+Once the Cameraman has gone into the Trigger Volume they are teleported to the disc.  They should then go in first person and for the most part not move around beyond adjusting the position they are looking at using the right mouse.  They should be in desktop mode and not VR mode.  A typical scenario is the Director (one controlling the Cameraman) should issue the Camera Position Events.  Here is a short video showing what is going on when commands are issued:
+
+[Short Video on Using Cameraman Script](https://www.youtube.com/watch?v=ZIOoojrF_Ek)
 
