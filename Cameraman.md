@@ -6,7 +6,7 @@ There are two basic roles when using the Cameraman script.  The first is the Cam
 
 ## Configure Camera Positions
 
-You can predefine up to 18 camera positions to move the cameraman and disc to.  The format of the comma delimited control string is Event Name, the word dummy, X position, Y position, Z position and Z rotation.  The X, Y and Z Positions are in world coordinates and not relative coordinates.  The word dummy was put in for a future feature not yet implemented but still needs to be in the configuration.  
+You can predefine up to 18 camera positions to move the cameraman and disc to.  The format of the comma delimited control string is Event Name, the X position, Y position, Z position and Z rotation.  The X, Y and Z Positions are in world coordinates and not relative coordinates.  The word dummy was put in for a future feature not yet implemented but still needs to be in the configuration.  
 
 ![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/camerconfig.png)
 
