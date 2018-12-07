@@ -32,3 +32,5 @@ This click is kicked off by a Simple Collision which send the initial Move1 Even
 The Logic Sequence Player setup:
 
 ![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/LogicSeqCheckForMovement.png)
+
+[Short Video Showing Movement Controller In Sansar](https://www.youtube.com/watch?v=77oUKXH9nNI)
