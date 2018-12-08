@@ -4,6 +4,8 @@ The cameraman script works by taking control of an avatar and a disc that the av
 
 There are two basic roles when using the Cameraman script.  The first is the Cameraman.  This is the avatar that is standing on the disk and acts as the Camera.  The second is the Director.  This is the person that is issuing the Cameraman positions to move to.  These can be two different avatars or the Cameraman can also be the Director (they control where they are moved).  In any case, even if you are wanting to be both the Director and Cameraman you must Trigger both Roles via stepping into the separate Director and Cameraman Trigger volumes.  
 
+There are three things you must get from the store to get the entire Camera System.  The Camera - Set Director item, the Camera - Set Cameraman item and the Camera - Platform.
+
 ## Configure Camera Positions
 
 You can predefine up to 18 camera positions to move the cameraman and disc to.  The format of the comma delimited control string is Event Name, the X position, Y position, Z position and Z rotation.  The X, Y and Z Positions are in world coordinates and not relative coordinates.  The word dummy was put in for a future feature not yet implemented but still needs to be in the configuration.  
