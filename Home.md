@@ -7,7 +7,7 @@ Welcome to the Sansar-Simple-And-Reflex-Script-Integration wiki!  This wiki is a
   * [Key Pressed](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Key-Pressed)
 
 ### Logic
-  * [Logic Sequence Checker](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Proximity-Detector)
+  * [Logic Sequence Checker](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Logic-Sequence-Checker)
   * [Logic Sequence Player](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Logic-Sequence-Player)
 
 ### Action / Actuator
