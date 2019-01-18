@@ -2,7 +2,7 @@
 
 The **Logic Sequence Checker Multiple** script checks against multiple codes and sends out a messages whether it matched or didn't match a code.  Unlike the original Logic Sequence Checker this one does not send out messages after it receives each event (i.e. element in a code), but, rather it waits until the entire sequence has been delivered and then checks against all the sequences that are configured to test for.    
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/LogicSequenceChecker.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/LogicSequenceCheckerMultiple.png)
 
 **Sequence Name** - the name of the Sequence.
 
