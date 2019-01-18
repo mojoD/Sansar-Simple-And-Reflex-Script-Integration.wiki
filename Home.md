@@ -8,6 +8,7 @@ Welcome to the Sansar-Simple-And-Reflex-Script-Integration wiki!  This wiki is a
 
 ### Logic
   * [Logic Sequence Checker](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Logic-Sequence-Checker)
+  * [Logic Sequence Checker Multiple](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Logic-Sequence-Checker-Multiple)
   * [Logic Sequence Player](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Logic-Sequence-Player)
 
 ### Action / Actuator
