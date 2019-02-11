@@ -13,7 +13,7 @@ The Animation Controller Script uses Animation Clips to animate.  These animatio
   * **playonce** - Plays the clip just one time
   * **loopX** - Where X is a number like Loop5.  Plays the animation X times.  Loop5 will play the animation 5 times.
   * **loop** - with no number after it will loop the animation until it gets another Animation Event.
-* **Playback Speed** - 1 is normal speed.  2 is twice as fast. .5 is half as fast.
+* **Playback Speed** - 1 is normal speed.  2 is twice as fast. .5 is half as fast.  Use negative numbers to play backwards.
 * **Blend Duration** - not yet implemented.
 
 ![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/npcanimationsNew.png)
