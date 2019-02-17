@@ -5,6 +5,7 @@ Welcome to the Sansar-Simple-And-Reflex-Script-Integration wiki!  This wiki is a
   * [Complex Interaction Rectangle](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Complex-Interaction-Rectangle)
   * [Proximity Detector](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Proximity-Detector)
   * [Key Pressed](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Key-Pressed)
+  * [Multiple Chat Commands](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Trigger-Multiple-Chat-Commands)
 
 ### Logic
   * [Logic Sequence Checker](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Logic-Sequence-Checker)
