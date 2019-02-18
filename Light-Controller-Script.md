@@ -18,7 +18,7 @@ The Light Controller Script uses control strings that act as small programs for 
 
 The Light Controller Script Control Strings have the following parameters that can be set:
 
-**Event Name - **
+* **Event Name** - 
 
 
 ## Making it a Disco Light
