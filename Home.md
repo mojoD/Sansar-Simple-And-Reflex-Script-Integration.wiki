@@ -16,5 +16,6 @@ Welcome to the Sansar-Simple-And-Reflex-Script-Integration wiki!  This wiki is a
   * [Action Instrument](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Action-Instrument)
   * [Animation Controller](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Animation-Controller-Script)
   * [Cut Action Camera](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Cameraman)
+  * [Light Controller](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Light-Controller-Script)
   * [Movement Controller](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Movement-Controller-Script)
   * [Piano Sample Pack](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Piano-Sample-Pack)
