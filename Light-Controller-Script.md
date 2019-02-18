@@ -6,6 +6,6 @@ The Light Controller is script to control various effects on a light.  You can p
 
 The Light Controller can control up to two lights in the object.  In the disco example below, a spot light and a point light was used.  The spot light was the main light coming out of the can light and the point light was used to create the effect of the bulb lighting the interior or the can.  
 
-INSERT LIGHT 1 
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/light1.png)
 
 ## Making it a Disco Light
