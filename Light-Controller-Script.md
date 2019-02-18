@@ -22,8 +22,10 @@ The Light Controller Script Control Strings have the following parameters that c
 * **Light Intensity** - the intensity of the light.  From 0 to 100.
 * **Light Color** - the color is set using the next four parameters.  
   * Light Mode1 below is an example of how to set a specific color for the light.  The fields are 1, 0, 0, 1.  It is using a structure called Sansar.Color that means the first value is the red value, the second value is the green value, the third value is the blue value and the fourth value is the alpha value.  These values must be between 0 and 1.  Since the Red Value is 1 and the Green and Blue values are 0 this means the light will be red.  Any color can be achieved using this Red/Green/Blue (RGB) value setting approach.  The Alpha value opacity of the color with 0 being transparent and 1 being opaque.  
-**Light Mode5 below is an example of using the random feature for setting the light color.  You call this functionality by putting the word random in the first (red) parameter.  It then ignores the next 3 light color parameters.  Using the word random means that light will be set to a random color at run time instead of you setting it to a specific color.
-* 
+  * Light Mode5 below is an example of using the random feature for setting the light color.  You call this functionality by putting the word random in the first (red) parameter.  It then ignores the next 3 light color parameters.  Using the word random means that light will be set to a random color at run time instead of you setting it to a specific color.
+* **Light Angle** - is used for spot lights.  This is the cone angle of the spot light.  10 would be a tight spot light and 90 would be a wider spot light.  Valid values are 0.1 to 160.
+* **Light Angular Falloff** - sets the edge of the spot light.  Valid values are 0 to 1.  A low value makes the edge of the light cone very sharp and defined.  A higher value will make the end of the light code fuzzier/softer and less defined.
+
 
 
 ## Making it a Disco Light
