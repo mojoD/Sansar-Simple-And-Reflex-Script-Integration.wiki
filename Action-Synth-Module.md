@@ -4,7 +4,7 @@ This module is the heart of my Synth Instrument that plays notes using an in wor
 
 ![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/ActionSynthModule.png)
 
-**Input Channel** - this is the channel the synthesizer is listening to.  This is paired with the keyboard keys that also have a setting for input channel.  This allows you to have more than one synth in an experience with each using a different input channel.
+**Input Channel** - this is the channel the synthesizer is listening to.  This is paired with the keyboard keys that also have a setting for input channel.  This allows you to have more than one synth in an experience with each using a different input channel.  It is set to **K1** in this example.
 
 **S#SoundResources** - with the # being a number 0 through 7.  The number represents the octave on the keyboard.  This is where you identify the sample to use for appropriate note in the octave.  For example, S3SoundResources represents the samples for the 3rd octave on the keyboard.  The Sound Resources use a List for input and the Action Synth Module script expects 12 entries for each octave list.  These represent the 12 notes in an octave.  The 0 entry of this list is a C note, the 1 entry in the list is C#, the 2 entry is D, etc.  The Action Synth Module uses both the Sound Resource and the Pitch Offset to determine what note to play.
 
