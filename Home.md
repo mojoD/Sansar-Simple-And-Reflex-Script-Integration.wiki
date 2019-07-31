@@ -13,6 +13,7 @@ Welcome to the Sansar-Simple-And-Reflex-Script-Integration wiki!  This wiki is a
   * [Logic Sequence Player](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Logic-Sequence-Player)
 
 ### Action / Actuator
+  * [Action Audio Controller](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Action-Audio-Controller)
   * [Action Instrument](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Action-Instrument)
   * [Animation Controller](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Animation-Controller-Script)
   * [Cut Action Camera](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/wiki/Cameraman)
