@@ -1,17 +1,15 @@
-# Display Modal Message From Trigger Volume in Chat
+# Display Web Page Dialog from Trigger Volume
 
 This script is meant to be put in a Collision Volume.  The Modal Volume displays a http url in the chat window for people to click on to launch a web browser with that url.
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/ModalMessage.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/DisplayWebPage.png)
 
-**Modal Message** - the message associated with the left button.
+**Web Page** - the URL to display in chat.
 
-**Help Message** - the message associated with the right button.
+In this example, when the person enters the trigger volume the url in the script is sent to the chat window for the user to click on.
 
-In this example, there are two buttons.  An OK button and a help button.  When the user enters the collision volume, the dialog is displayed with the two buttons.  
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/DisplayWebPage2.png)
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/ModalMessageInWorld1.png)
+When the user clicks on the url in the chat window it brings up the web page in their browser.  In this case, it went to a page in the store so you could get my free tee shirt.
 
-If the user clicks on the Help Button the following message is displayed in their chat window.
-
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/ModalMessageInWorld2.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/DisplayWebPage3.png)
