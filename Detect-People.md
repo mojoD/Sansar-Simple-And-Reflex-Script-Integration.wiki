@@ -2,4 +2,10 @@ This script is dropped in an object.  It will detect any avatars within a range 
 
 ![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/DetectPeople.png)
 
-**Current Instrument Integration** - the text to display when mousing over (i.e. the hint).
+**Detect Event** - the event that starts the script.  It does a new scan for Avatars every time it sees this message.
+
+**Avatars Detected** - The name of the simple script event that it sends for each avatar that is detected.  You can get the name and other information about the avatar using these simple script messages.
+
+**No One Detected** - it sends this simple script event if no one was within range of the object with this script in it.
+
+**Detection Range** - how many meters from the object it should scan for avatars to be in range to send the simple messages.
