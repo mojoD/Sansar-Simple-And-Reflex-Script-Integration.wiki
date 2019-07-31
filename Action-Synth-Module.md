@@ -8,7 +8,11 @@ This module is the heart of my Synth Instrument that plays notes using an in wor
 
 **S#SoundResources** - with the # being a number 0 through 7.  The number represents the octave on the keyboard.  This is where you identify the sample to use for appropriate note in the octave.  For example, S3SoundResources represents the samples for the 3rd octave on the keyboard.  The Sound Resources use a List for input and the Action Synth Module script expects 12 entries for each octave list.  These represent the 12 notes in an octave.  The 0 entry of this list is a C note, the 1 entry in the list is C#, the 2 entry is D, etc.  The Action Synth Module uses both the Sound Resource and the Pitch Offset to determine what note to play.
 
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/S0SoundResourcs.png)
+
 **S#Offset** - with the # being a number 0 through 7 like the SoundResource List.  Each octave has a list for the notes in the octave and the Offset is the semitone pitch offset from the Sample identified in the previous list. 
+
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/S0Offset.png)
 
 For example, in the above example, you have two samples that are in the 3rd octave.  I name my samples with the Instrument followed by the Pitch and the Octave.  So, the two samples are for a Steel String Guitar and they are named Steel D3 and Steel A3.  The SoundResources are set to these sample audio files.  The offsets provide information to get the right pitch.  For example, the first Sound Resource is Steel D3 meaning it is using D3 as the starting point.  The Offset is -2 which means if offsets from D3 by two semitones which will result in a C note being played.  The second offset is -1 meaning the second note will be C#, the third has 0 offset meaning it will just play the sample and you will hear a D note, the fourth note is a offset by 1 which means it will play a D#, etc.
 
