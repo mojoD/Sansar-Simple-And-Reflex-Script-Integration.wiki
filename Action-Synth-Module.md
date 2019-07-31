@@ -16,3 +16,7 @@ This module is the heart of my Synth Instrument that plays notes using an in wor
 
 For example, in the above example, you have two samples that are in the 3rd octave.  I name my samples with the Instrument followed by the Pitch and the Octave.  So, the two samples are for a Steel String Guitar and they are named Steel D3 and Steel A3.  The SoundResources are set to these sample audio files.  The offsets provide information to get the right pitch.  For example, the first Sound Resource is Steel D3 meaning it is using D3 as the starting point.  The Offset is -2 which means if offsets from D3 by two semitones which will result in a C note being played.  The second offset is -1 meaning the second note will be C#, the third has 0 offset meaning it will just play the sample and you will hear a D note, the fourth note is a offset by 1 which means it will play a D#, etc.
 
+**Enable Event** - the Action Synth is listening for an event named this to load in the samples and offsets to play the instrument (in this case a Steel String Guitar).  This event is sent by the Synth Controller Script that allows you to select different instruments or patches to play using the keyboard.  
+
+**Disable Event** - this is the event to turn off the synth.
+
