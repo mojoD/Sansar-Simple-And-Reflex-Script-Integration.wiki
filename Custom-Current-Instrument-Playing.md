@@ -3,3 +3,5 @@ This Script is used in my Synth, but, I am posting it because it shows how you c
 ![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/CustomCurrentInstrumentPlaying.png)
 
 **Current Instrument Integration** - the text to display when mousing over (i.e. the hint).
+
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/hint.png)
