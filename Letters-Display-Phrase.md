@@ -10,7 +10,7 @@ This script is used with the LetterAnimation object and it's LetterAnimation2.cs
 
 For example, this is a simple 4 letter message board.  To start with it is all sent to blank letters.
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/phrase2.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/Phrase2.png)
 
 Each letter is set to display to a message for which letter to display.  For example, the first letter tile is set to listen for the Phrase1 message (which is being sent by this Letter Phrase Display script) and it is looking for the 1st letter in the phrase (i.e. Letter Position 0).  The second tile would have the same Letter Event (Phrase1), but, would be looking for the second letter (i.e. Letter Position 1) ... the array storing them is 0 based.
 
@@ -18,7 +18,7 @@ Each letter is set to display to a message for which letter to display.  For exa
 
 The person wanting to display a message on this simple message board does it from a chat command.  The enter the keyword /phrase and then the 4 word message they want to display.  In this case MOJO.
 
-![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/phrase3.png)
+![](https://github.com/mojoD/Sansar-Simple-And-Reflex-Script-Integration/blob/master/images/Phrase3.png)
 
 When they hit enter the Letters Display Phrase script which is subscribing to chat, gets the message and sends 4 custom reflective messages (one for each letter on the message board).  This results in this displayed on the message board.
 
